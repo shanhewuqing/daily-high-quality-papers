@@ -1,1 +1,5 @@
-PLACEHOLDER
+# 组织级单细胞CRISPR筛选揭示微蛋白功能与核糖体隐藏复杂性：对Nature Cell Biology论文的深度解读
+
+2026年11月27日，Nature Cell Biology在线发表了瑞士苏黎世大学Ataman Sendoel团队的研究论文《Tissue-wide single-cell CRISPR screening for microproteins unveils hidden layers of ribosomal complexity》。这项工作系统性地在小鼠表皮组织中开展了体内单细胞分辨率的CRISPR筛选，首次大规模绘制了“暗蛋白质组”中微蛋白的组织级功能图谱，并意外发现一个由长非编码RNA编码、序列与经典核糖体蛋白RPL41完全相同的微蛋白，其功能却截然不同，定位于核仁并调控核糖体生物发生。该研究不仅挑战了传统基因组注释对短开放阅读框的忽视，更揭示了转录本上下文如何使同一多肽序列产生功能分化，为理解蛋白质组复杂性开辟了新路径。
+
+（完整内容已上传，详见本地文件）
